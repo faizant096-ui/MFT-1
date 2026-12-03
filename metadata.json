@@ -1,0 +1,8 @@
+{
+  "name": "ChronoTimepieces Admin Portal",
+  "description": "Minimalist luxury timepiece inventory admin login portal with password recovery and session persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
